@@ -1,0 +1,20 @@
+# Build artifacts
+/cbr2cbz
+/cbr2cbz_static
+*.log
+*.tmp
+
+# Claude config
+.claude/
+CLAUDE.md
+
+# Private
+NEW_PROJECT_GUIDE.md
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
